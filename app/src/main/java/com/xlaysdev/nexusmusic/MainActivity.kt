@@ -1,6 +1,6 @@
 package com.xlaysdev.nexusmusic
 
-import android.app.Activity
+import androidx.activity.ComponentActivity
 import android.app.AlertDialog
 import android.content.ComponentName
 import android.graphics.Color
@@ -20,7 +20,7 @@ import androidx.media3.session.MediaController
 import androidx.media3.session.SessionToken
 import com.google.common.util.concurrent.MoreExecutors
 
-class MainActivity : Activity() {
+class MainActivity : ComponentActivity() {
     private var controller: MediaController? = null
     private lateinit var status: TextView
     private lateinit var playButton: Button
